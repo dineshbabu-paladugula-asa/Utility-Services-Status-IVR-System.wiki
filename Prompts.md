@@ -33,8 +33,7 @@ This document provides the prompts for the Utility Services Status IVR System.
 - **Prompt:** You have selected Electricity Services. Please choose from the following options:
   - Press 1 for Connection details
   - Press 2 for Bill details
-  - Press 3 for Outage Summary
-  - Press 4 for Maintenance Status
+  - Press 3 for Maintenance Status
   - Press 5 for Energy Usage information
   - Press 0 to return to the main menu
 
