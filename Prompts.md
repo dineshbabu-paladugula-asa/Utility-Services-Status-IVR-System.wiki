@@ -84,13 +84,13 @@ This document provides the prompts for the Utility Services Status IVR System.
   - Press 0 to speak with a specialist
 
 ### Last Booking Status
-- **Prompt:** Your last gas cylinder booking was on [Date] for [Type] cylinder. It was delivered on [Delivery Date].
+- **Prompt:** Your last gas cylinder booking was on [Date]. It was delivered on [Delivery Date].
 
 ### Next Booking Slot
 - **Prompt:** The next available booking slot for a gas cylinder delivery is [Date]. If you need more information, visit our [website] or press 0 to speak with a specialist.
 
 ### Usage Policy
-- **Prompt:** For information on gas cylinder usage policy, please visit our website at [website address].
+- **Prompt:** Yur Policy- [PolicyInfo]. For more information on gas cylinder usage policy, please visit our website at [website address].
 
 ### Safety Tips
 - **Prompt:** Always store your cylinder in a well-ventilated area away from heat sources.  
