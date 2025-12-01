@@ -12,8 +12,10 @@ This document provides the prompts for the Utility Services Status IVR System.
 ---
 
 ## User Authentication
-- **E_AuthDOB:** Prompt – To explore utility service options, authenticate yourself by entering DOB in the format of MMDDYYYY.  
+- **E_AuthDOB:** Prompt – To explore utility service options, authenticate yourself by entering DOB in the format of MMDDYYYY.
+- **confirmDOB:** Prompt - You entered [DOB]. Is this correct? Press 1 if this correct, Press 2 to re-enter your Date of Birth.  
 - **E_AuthCustomerId:** Prompt – Enter the last 6 digits of customer ID.
+- **confirmCustomerId:** Prompt - You entered [CustomerId]. Is this correct? Press 1 if this correct, Press 2 to re-enter your Customer Id.
 
 ---
 
@@ -146,3 +148,8 @@ This document provides the prompts for the Utility Services Status IVR System.
 
 ## General Specialist
 - **Prompt:** Please hold while we connect you to a general specialist.
+
+---
+
+**No Match:** - That entry is not valid.
+**No Input:** - I didn't get that.
