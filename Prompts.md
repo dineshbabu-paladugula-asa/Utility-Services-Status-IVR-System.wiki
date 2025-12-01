@@ -35,7 +35,7 @@ This document provides the prompts for the Utility Services Status IVR System.
   - Press 2 for Bill details
   - Press 3 for Maintenance Status
   - Press 4 for Energy Usage information
-  - Press 0 to return to the main menu
+  - Press 0 to speak with a specialist
 
 ### Connection Details
 - **Active:** Your electricity connection is active.  
@@ -59,7 +59,7 @@ This document provides the prompts for the Utility Services Status IVR System.
   - Press 1 for Water Connection details
   - Press 2 for Water Quality Information
   - Press 3 for Billing information
-  - Press 0 to return to the main menu
+  - Press 0 to speak with a specialist
 
 ### Water Connection Details
 - **Active:** Your water connection is active.  
@@ -67,11 +67,6 @@ This document provides the prompts for the Utility Services Status IVR System.
 
 ### Water Quality Report
 - **Prompt:** The last water quality test in your area was conducted on [Date], and the next scheduled test is on [Date].  
-  Key results from the last test include:  
-  - pH level at [value]  
-  - Chlorine level at [value]  
-  - Turbidity at [value]  
-
   The water was found [safe/within acceptable limits/not compliant].  
   For the complete report or more details, press 0 to speak with a water supply specialist.
 
@@ -86,7 +81,7 @@ This document provides the prompts for the Utility Services Status IVR System.
   - Press 2 for Next Booking slot
   - Press 3 for Usage Policy
   - Press 4 for Safety Tips
-  - Press 0 to return to the main menu
+  - Press 0 to speak with a specialist
 
 ### Last Booking Status
 - **Prompt:** Your last gas cylinder booking was on [Date] for [Type] cylinder. It was delivered on [Delivery Date].
@@ -136,7 +131,7 @@ This document provides the prompts for the Utility Services Status IVR System.
   - Press 1 to raise an Electricity Service Complaint
   - Press 2 to raise a Water Supply Complaint
   - Press 3 to raise a Gas Cylinder Complaint
-  - Press 0 to return to the main menu
+  - Press 0 to speak with a specialist
 
 ### Raise Electricity Service Complaint
 - **Prompt:** Please describe your electricity service complaint after the tone. A specialist will review it and get back to you within 24 hours.
