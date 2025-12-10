@@ -110,7 +110,7 @@ This document provides the prompts for the Utility Services Status IVR System.
   - Press 3 for Noise Pollution Levels
 
 ### Air Quality Index
-- **Prompt:** The current Air Quality Index in your area is [Index]. For detailed reports, please visit our website.
+- **Prompt:** The current Air Quality Index in your area is [Index], which is considered [AQIStatus]. For detailed reports, please visit our website.
 
 ### Water Pollution Levels
 - **Prompt:** The latest water pollution levels in your area are [Levels]. For detailed reports, please visit our website.
