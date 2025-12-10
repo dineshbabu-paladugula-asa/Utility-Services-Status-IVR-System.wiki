@@ -113,10 +113,10 @@ This document provides the prompts for the Utility Services Status IVR System.
 - **Prompt:** The current Air Quality Index in your area is [Index], which is considered [AQIStatus]. For detailed reports, please visit our website.
 
 ### Water Pollution Levels
-- **Prompt:** The latest water pollution levels in your area are [Levels]. For detailed reports, please visit our website.
+- **Prompt:** The current water quality in your area is rated as [WaterStatus]. For detailed reports, please visit our website.
 
 ### Noise Pollution Levels
-- **Prompt:** The latest noise pollution levels in your area are [Levels]. For detailed reports, please visit our website.
+- **Prompt:** The latest noise pollution levels in your area are [Decibel] dB, which is considered [NoiseStatus]. For detailed reports, please visit our website.
 
 ---
 
