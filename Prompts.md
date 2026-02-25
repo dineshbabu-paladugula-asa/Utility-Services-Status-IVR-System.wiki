@@ -153,3 +153,8 @@ This document provides the prompts for the Utility Services Status IVR System.
 
 **No Match:** - That entry is not valid.
 **No Input:** - I didn't get that.
+
+---
+
+## E_Error
+- **Prompt:** There is an issue processing your request. This call is being connected to a specialist.
